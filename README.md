@@ -61,6 +61,22 @@ I'm a Computer Science and Information Technology (CSIT) engineering student pas
 
 ### My Animated Coding Mascots
 
+
+<h2 align="center">My Coding Universe</h2>
+
+<p align="center">
+  <img src="./coding_mascots.gif" width="700" alt="Animated coding language mascots"/>
+</p>
+
+<p align="center">
+  <b>Languages & Tools I Explore</b>
+</p>
+
+<p align="center">
+  Python • C • Java • HTML • CSS • JavaScript • Git • GitHub • VS Code
+</p>
+
+
 <div align="center">
 
 <img src="./coding_mascots.gif" width="85%" alt="Animated programming language cartoon characters"/>
@@ -114,22 +130,6 @@ A machine learning project focused on predicting water potability using water qu
 <a href="https://github.com/SwastikaGhosal2040/water-potability-checker">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github" alt="View repository"/>
 </a>
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<a href="https://github.com/Subham936">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Subham936&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics"/>
-</a>
-
-<a href="https://github.com/Subham936">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subham936&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-</a>
-
-</div>
 
 ---
 
