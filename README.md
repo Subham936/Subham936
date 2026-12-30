@@ -77,11 +77,6 @@ I'm a Computer Science and Information Technology (CSIT) engineering student pas
 </p>
 
 
-<div align="center">
-
-<img src="./coding_mascots.gif" width="85%" alt="Animated programming language cartoon characters"/>
-
-</div>
 
 ---
 
